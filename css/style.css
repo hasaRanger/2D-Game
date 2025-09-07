@@ -10,9 +10,10 @@ html, body{
 }
 
 .background{
-    background-image: url("/assets/images/background/background.png");
-    background-size: cover;
+    background-image: url("/assets/images/background/ground_layer.png"), url("/assets/images/background/mountains_layer.png"), url("/assets/images/background/clouds_layer.png"), url("/assets/images/background/sky_layer.png");
+    background-size: cover, cover, cover, cover;
     background-position: center;
+    background-repeat: no-repeat, no-repeat, no-repeat, no-repeat;
     position: relative;
     width: 100vw;
     height: 100vh;
