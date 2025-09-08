@@ -11,12 +11,8 @@ function idle(){
     idleWorker = setInterval(() => {
         idleImage += 1;
         if (idleImage > 9) idleImage = 0;
-        document.getElementById("character").src = "/assets/images/character movements/Idle__00" + idleImage + ".png";
+        document.getElementById("character").src = "assets/images/character movements/Idle__00" + idleImage + ".png";
     }, 150);
-
-    idleImage += 1;
-    if(idleImage > 9) idleImage = 0;
-    document.getElementById("character").src = "/assets/images/character movements/Idle__00"+idleImage+".png";   
 }
 
 //run animation
@@ -29,7 +25,7 @@ function run(){
     runWorker = setInterval(() => {
         runImage += 1;
         if(runImage > 9) runImage = 0;
-        document.getElementById("character").src = "/assets/images/character movements/Run__00"+runImage+".png";
+        document.getElementById("character").src = "assets/images/character movements/Run__00"+runImage+".png";
     }, 100);
 
 }
@@ -44,7 +40,7 @@ function jump(){
     jumpWorker = setInterval(() => {
         jumpImage += 1;
         if(jumpImage > 9) jumpImage = 0;
-        document.getElementById("character").src = "/assets/images/character movements/Jump__00"+jumpImage+".png";
+        document.getElementById("character").src = "assets/images/character movements/Jump__00"+jumpImage+".png";
     }, 100);
 }
 
@@ -58,7 +54,7 @@ function slide(){
     slideWorker = setInterval(() => {
         slideImage += 1;
         if(slideImage > 9) slideImage = 0;
-        document.getElementById("character").src = "/assets/images/character movements/Slide__00"+slideImage+".png";
+        document.getElementById("character").src = "assets/images/character movements/Slide__00"+slideImage+".png";
     }, 100);
 }
 
@@ -72,6 +68,6 @@ function dead(){
     deadWorker = setInterval(() => {
         deadImage += 1;
         if(deadImage > 9) deadImage = 0;
-        document.getElementById("character").src = "/assets/images/character movements/Dead__00"+deadImage+".png";
+        document.getElementById("character").src = "assets/images/character movements/Dead__00"+deadImage+".png";
     }, 100);
 }
