@@ -52,7 +52,7 @@ html, body{
 }
 
 .title{
-    font-size: clamp(150px, 12vw, 250px);
+    font-size: clamp(150px, 15vw, 250px);
     font-family:"Jersey 10", sans-serif;
     font-weight: bold;
     letter-spacing: 0.05em;
@@ -91,7 +91,10 @@ html, body{
     color: white;
     text-shadow:-1px -1px 0 black, 1px -1px 0 black, -1px  1px 0 black, 1px  1px 0 black;/*Mimics text stroke*/ 
     background-color: rgb(255, 0, 0);
-    box-shadow: 0px 5px black, 0px -5px black, 5px 0px black, -5px 0px black, 0px 10px #00000038, 5px 5px #00000038, -5px 5px #00000038, inset 0px 5px #ffffff36 ;
+    box-shadow: 0px 5px black, 0px -5px black, 
+    5px 0px black, -5px 0px black, 
+    0px 10px #00000038, 5px 5px #00000038, 
+    -5px 5px #00000038, inset 0px 5px #ffffff36 ;
     border-radius: clamp(12px, 1.5vw, 25px);
     border: none;
     text-transform: uppercase;
@@ -108,7 +111,10 @@ html, body{
 .play:hover{
     color: black;
     background-color: rgb(255, 0, 0);
-    box-shadow: 0px 5px black, 0px -5px black, 5px 0px black, -5px 0px black, 0px 10px #00000038, 5px 5px #00000038, -5px 5px #00000038, inset 0px 5px #ffffff36 ;
+    box-shadow: 0px 5px black, 0px -5px black,
+     5px 0px black, -5px 0px black,
+     0px 10px #00000038, 5px 5px #00000038, 
+     -5px 5px #00000038, inset 0px 5px #ffffff36 ;
     text-shadow: none;
 }
 
