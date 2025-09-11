@@ -88,10 +88,10 @@ function updateScore(){
 
 //move background to the left
 let groundX = 0;
+let forestX = 0;
 let mountainsX = 0;
 let cloudsX = 0;
 let skyX = 0;
-let forestX = 0;
 var backgroundWorker = null;
 
 function moveBackground(){
@@ -101,10 +101,10 @@ function moveBackground(){
         () => {
             groundX -= 10;
             forestX -= 5;
-            mountainsX -= 4;
-            cloudsX -= 2;
+            mountainsX -= 2;
+            cloudsX -= 1;
             skyX -= 0.5;
-            document.getElementById("background").style.backgroundPosition = `${groundX}px center, ${mountainsX}px center, ${cloudsX}px center, ${skyX}px center`;
+            document.getElementById("background").style.backgroundPosition = `${groundX}px center, ${forestX}px center, ${mountainsX}px center, ${cloudsX}px center, ${skyX}px center`;
         },50
     );
 }
