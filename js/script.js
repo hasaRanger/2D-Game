@@ -1,6 +1,16 @@
 window.onload = () => {
-    idle();
-    moveBackground();
+    idle(); // Start idle animation as soon as the window loads
+    // Score board is hidden in the title screen
+    document.getElementById("score").classList.add("hidden");
+    document.getElementById("highest-score").classList.add("hidden");
+    document.getElementById("play").onclick = () => {
+        // Show score and highest score when play is pressed
+        document.getElementById("score").classList.remove("hidden");
+        document.getElementById("highest-score").classList.remove("hidden");
+        document.getElementById("title").classList.add("hidden");
+        moveBackground();
+        updateScore();
+    }
 };
 
 //idle animation
@@ -13,7 +23,7 @@ function idle(){
         idleImage += 1;
         if (idleImage > 9) idleImage = 0;
         document.getElementById("character").src = "assets/images/character movements/Idle__00" + idleImage + ".png";
-    }, 150);
+    }, 180);
 }
 
 //run animation
@@ -83,7 +93,7 @@ function updateScore(){
     scoreWorker = setInterval(() => {
         score += 1;
         document.getElementById("score").innerText = "Score: " + score;
-    }, 1000);
+    }, 100);
 }
 
 //move background to the left
@@ -107,4 +117,13 @@ function moveBackground(){
             document.getElementById("background").style.backgroundPosition = `${groundX}px center, ${forestX}px center, ${mountainsX}px center, ${cloudsX}px center, ${skyX}px center`;
         },50
     );
+}
+
+let obstacles = ["flame.gif", "dragon.jpg", "poison_ivy.gif", "mosquito.gif"];
+let obstacleSpace = 800; //minimum distance between obstacles
+let spawnTimer = 0;
+let obstacleWorker = null;
+
+function spawnObstacles(){
+    let size = Math.random() * (70 - 30) + 30;
 }
