@@ -4,6 +4,8 @@ window.onload = () => {
     document.getElementById("score").classList.add("hidden");
     document.getElementById("highest-score").classList.add("hidden");
     document.getElementById("play").onclick = () => {
+        stopIdle(); // Stop idle animation when play is pressed
+        run();
         // Show score and highest score when play is pressed
         document.getElementById("score").classList.remove("hidden");
         document.getElementById("highest-score").classList.remove("hidden");
@@ -16,14 +18,19 @@ window.onload = () => {
 //idle animation
 var idleImage = 0;
 var idleWorker = null;
+
 function idle(){
     if (idleWorker) return; //prevents multiple intervals
 
     idleWorker = setInterval(() => {
         idleImage += 1;
         if (idleImage > 9) idleImage = 0;
-        document.getElementById("character").src = "assets/images/character movements/Idle__00" + idleImage + ".png";
+        document.getElementById("character").src = "assets/images/character movements/Idle/Idle__00" + idleImage + ".png";
     }, 180);
+}
+function stopIdle(){
+    clearInterval(idleWorker);
+    idleWorker = null;
 }
 
 //run animation
@@ -31,14 +38,18 @@ var runImage = 0;
 var runWorker = null;
 
 function run(){
-    if(runworker) return;
+    if(runWorker) return;
 
     runWorker = setInterval(() => {
         runImage += 1;
         if(runImage > 9) runImage = 0;
-        document.getElementById("character").src = "assets/images/character movements/Run__00"+runImage+".png";
-    }, 100);
+        document.getElementById("character").src = "assets/images/character movements/Run/Run__00"+ runImage + ".png";
+    }, 200);
 
+}
+function stopRun(){
+    clearInterval(runWorker);
+    runWorker = null;
 }
 
 //jump animation
@@ -51,8 +62,8 @@ function jump(){
     jumpWorker = setInterval(() => {
         jumpImage += 1;
         if(jumpImage > 9) jumpImage = 0;
-        document.getElementById("character").src = "assets/images/character movements/Jump__00"+jumpImage+".png";
-    }, 100);
+        document.getElementById("character").src = "assets/images/character movements/Jump/Jump__00"+ jumpImage +".png";
+    }, 200);
 }
 
 //slide animation
@@ -65,7 +76,7 @@ function slide(){
     slideWorker = setInterval(() => {
         slideImage += 1;
         if(slideImage > 9) slideImage = 0;
-        document.getElementById("character").src = "assets/images/character movements/Slide__00"+slideImage+".png";
+        document.getElementById("character").src = "assets/images/character movements/Slide/Slide__00"+slideImage+".png";
     }, 100);
 }
 
@@ -79,7 +90,7 @@ function dead(){
     deadWorker = setInterval(() => {
         deadImage += 1;
         if(deadImage > 9) deadImage = 0;
-        document.getElementById("character").src = "assets/images/character movements/Dead__00"+deadImage+".png";
+        document.getElementById("character").src = "assets/images/character movements/Dead/Dead__00"+deadImage+".png";
     }, 100);
 }
 
