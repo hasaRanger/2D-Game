@@ -72,7 +72,7 @@ html, body{
 }
 
 .title{
-    font-size: clamp(150px, 15vw, 250px);
+    font-size: clamp(200px, 15vw, 250px);
     font-family:"Jersey 10", sans-serif;
     font-weight: bold;
     letter-spacing: 0.05em;
@@ -147,7 +147,7 @@ html, body{
         /* Small PC screens (1024px to 1366px) - common laptop sizes */
         @media screen and (min-width: 1024px) and (max-width: 1366px) {
             .title {
-                font-size: clamp(100px, 10vw, 180px);
+                font-size: clamp(200px, 15vw, 250px);
                 top: clamp(60px, 12vh, 120px);
             }
             
@@ -165,7 +165,7 @@ html, body{
         /* Medium PC screens (1366px to 1920px) - most common desktop sizes */
         @media screen and (min-width: 1366px) and (max-width: 1920px) {
             .title {
-                font-size: clamp(120px, 9vw, 200px);
+                font-size: clamp(200px, 15vw, 250px);
                 top: clamp(80px, 14vh, 140px);
             }
             
@@ -183,7 +183,7 @@ html, body{
         /* Large PC screens (1920px to 2560px) - Full HD to QHD */
         @media screen and (min-width: 1920px) and (max-width: 2560px) {
             .title {
-                font-size: clamp(140px, 8vw, 220px);
+                font-size: clamp(200px, 15vw, 250px);
                 top: clamp(100px, 15vh, 160px);
             }
             
@@ -207,7 +207,7 @@ html, body{
         /* Ultra-wide and 4K screens (2560px and above) */
         @media screen and (min-width: 2560px) {
             .title {
-                font-size: clamp(160px, 7vw, 280px);
+                font-size: clamp(200px, 15vw, 250px);
                 top: clamp(120px, 16vh, 200px);
             }
             
@@ -241,7 +241,7 @@ html, body{
             }
             
             .title {
-                font-size: clamp(100px, 10vw, 240px);
+                font-size: clamp(200px, 15vw, 250px);
             }
         }
 
