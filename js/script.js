@@ -100,8 +100,8 @@ function moveBackground(){
     backgroundWorker = setInterval(
         () => {
             groundX -= 10;
-            forestX -= 7;
-            mountainsX -= 5;
+            forestX -= 5;
+            mountainsX -= 4;
             cloudsX -= 2;
             skyX -= 0.5;
             document.getElementById("background").style.backgroundPosition = `${groundX}px center, ${mountainsX}px center, ${cloudsX}px center, ${skyX}px center`;
