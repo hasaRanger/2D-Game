@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+.hidden {
+    display: none !important;
+}
+
 html, body{
     height: 100%;
     overflow: hidden;/*Prevents scrollbars from appearing*/
@@ -47,7 +51,7 @@ html, body{
     position: relative;
     display: flex;
     flex-direction: row;
-    gap: 24px; /* Adjust this value for more or less space */
+    gap: 50px; 
     top: clamp(15px, 2vh, 40px);
     left: clamp(15px, 2vw, 40px);
     z-index: 100;/*Ensures score is always on top*/
@@ -58,7 +62,6 @@ html, body{
     text-shadow:-1px -1px 0 rgb(146, 111, 5),
      1px -1px 0 black, -1px  1px 0 rgb(146, 111, 5),
       1px  1px 0 black;/*Mimics text stroke*/ 
-    z-index: 100;/*Ensures score is always on top*/
 }
 
 .highest-score{
