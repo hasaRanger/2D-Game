@@ -1,5 +1,6 @@
 window.onload = () => {
     idle();
+    moveBackground();
 };
 
 //idle animation
@@ -70,4 +71,38 @@ function dead(){
         if(deadImage > 9) deadImage = 0;
         document.getElementById("character").src = "assets/images/character movements/Dead__00"+deadImage+".png";
     }, 100);
+}
+
+//update score every second
+var score = 0;
+var scoreWorker = null;
+
+function updateScore(){
+    if(scoreWorker) return;
+
+    scoreWorker = setInterval(() => {
+        score += 1;
+        document.getElementById("score").innerText = "Score: " + score;
+    }, 1000);
+}
+
+//move background to the left
+let groundX = 0;
+let mountainsX = 0;
+let cloudsX = 0;
+let skyX = 0;
+var backgroundWorker = null;
+
+function moveBackground(){
+    if(backgroundWorker) return;
+    
+    backgroundWorker = setInterval(
+        () => {
+            groundX -= 10;
+            mountainsX -= 5;
+            cloudsX -= 2;
+            skyX -= 0.5;
+            document.getElementById("background").style.backgroundPosition = `${groundX}px center, ${mountainsX}px center, ${cloudsX}px center, ${skyX}px center`;
+        },50
+    );
 }
