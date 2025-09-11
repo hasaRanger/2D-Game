@@ -15,7 +15,7 @@ html, body{
      url("/assets/images/background/mountains_layer2.0.png"),
       url("/assets/images/background/clouds_layer.png"),
        url("/assets/images/background/sky_layer.png");
-    background-size: cover, cover, cover, cover;
+    background-size: cover, cover, cover, cover, cover;
     background-position: center;
     background-repeat: repeat-x, repeat-x, repeat-x, repeat-x;
     position: relative;
