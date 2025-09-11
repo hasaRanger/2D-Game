@@ -10,8 +10,9 @@ html, body{
 }
 
 .background{
-    background-image: url("/assets/images/background/ground_layer.png"),
-     url("/assets/images/background/mountains_layer.png"),
+    background-image: url("/assets/images/background/ground_layer.png"), 
+    url("/assets/images/background/forest_layer.png"),
+     url("/assets/images/background/mountains_layer2.0.png"),
       url("/assets/images/background/clouds_layer.png"),
        url("/assets/images/background/sky_layer.png");
     background-size: cover, cover, cover, cover;

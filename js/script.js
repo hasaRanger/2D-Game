@@ -91,6 +91,7 @@ let groundX = 0;
 let mountainsX = 0;
 let cloudsX = 0;
 let skyX = 0;
+let forestX = 0;
 var backgroundWorker = null;
 
 function moveBackground(){
@@ -99,6 +100,7 @@ function moveBackground(){
     backgroundWorker = setInterval(
         () => {
             groundX -= 10;
+            forestX -= 7;
             mountainsX -= 5;
             cloudsX -= 2;
             skyX -= 0.5;
