@@ -39,16 +39,29 @@ html, body{
     z-index: 10;/*Ensures UI is always on top*/
 }
 
-.score{
+.score-container{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    gap: 24px; /* Adjust this value for more or less space */
+    top: clamp(15px, 2vh, 40px);
+    left: clamp(15px, 2vw, 40px);
+    z-index: 100;/*Ensures score is always on top*/
     font-size: clamp(24px, 3vw, 50px);
     font-weight: bold;
     font-family:"Tiny5", sans-serif;
     color: rgb(200, 188, 25);
-    text-shadow:-1px -1px 0 rgb(146, 111, 5), 1px -1px 0 black, -1px  1px 0 rgb(146, 111, 5), 1px  1px 0 black;/*Mimics text stroke*/ 
-    position: absolute;
-    top: clamp(15px, 2vh, 40px);
-    left: clamp(15px, 2vw, 40px);
+    text-shadow:-1px -1px 0 rgb(146, 111, 5),
+     1px -1px 0 black, -1px  1px 0 rgb(146, 111, 5),
+      1px  1px 0 black;/*Mimics text stroke*/ 
     z-index: 100;/*Ensures score is always on top*/
+}
+
+.highest-score{
+    color: rgb(194, 130, 28);
+    text-shadow:-1px -1px 0 rgb(255, 0, 0),
+     1px -1px 0 black, -1px  1px 0 rgb(255, 0, 0),
+      1px  1px 0 black;/*Mimics text stroke*/ 
 }
 
 .title{
@@ -80,7 +93,7 @@ html, body{
     height: clamp(100px, 25vh, 400px);
     width: clamp(80px, 8vw, 320px);
     left: clamp(30px, 8vw, 120px);
-    bottom: clamp(20px, 10vh, 100px);
+    bottom: clamp(10px, 10vh, 50px);
     z-index: 10;
     image-rendering: pixelated;/*Prevents anti-aliasing on character*/
     -ms-interpolation-mode: nearest-neighbor;
