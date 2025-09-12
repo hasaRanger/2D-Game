@@ -98,7 +98,7 @@ html, body{
 .character{
     position: absolute;
     height: clamp(100px, 25vh, 400px);
-    width: clamp(80px, 8vw, 320px);
+    width: auto; /*changed from "clamp(80px, 8vw, 320px)" to auto; character width gets messy in with different animations.*/
     left: clamp(30px, 8vw, 120px);
     bottom: clamp(10px, 10vh, 50px);
     z-index: 10;
